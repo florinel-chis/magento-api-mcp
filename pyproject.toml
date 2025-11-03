@@ -1,0 +1,26 @@
+[project]
+name = "magento-api-mcp"
+authors = [
+    { name = "MCP Developer", email = "dev@example.com" }
+]
+version = "0.1.0"
+description = "MCP server for searching Magento 2 REST API documentation"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fastmcp",
+    "sqlite-utils",
+    "pydantic",
+]
+
+[project.scripts]
+magento-api-mcp = "magento_api_mcp.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = [
+    "mcp>=1.16.0",
+]

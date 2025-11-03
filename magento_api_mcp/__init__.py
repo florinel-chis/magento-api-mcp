@@ -1,0 +1,1 @@
+# Magento API MCP Server
